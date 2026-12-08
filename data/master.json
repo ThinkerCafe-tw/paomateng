@@ -29249,5 +29249,43 @@
     ],
     "predicted_resumption_time": null,
     "actual_resumption_time": null
+  },
+  {
+    "id": "8ae4cac2a06ddc2901a0757344f5270e",
+    "title": "今（6）日11時屏東=南州間發生號誌故障，經號誌單位全力搶修，已於13:30恢復正常",
+    "publish_date": "2026/09/06",
+    "detail_url": "https://www.railway.gov.tw/tra-tip-web/tip/tip009/tip911/newsDtl?newsNo=8ae4cac2a06ddc2901a0757344f5270e&page=3",
+    "classification": {
+      "category": "Disruption_Resumption",
+      "keywords": [
+        "號誌故障",
+        "恢復正常"
+      ],
+      "event_group_id": "20260906_今_6_日屏東_南州間發生號誌故障_經號誌單位全力搶修_已於"
+    },
+    "version_history": [
+      {
+        "scraped_at": "2026-12-08T10:25:03.852544+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">今（6）日11時屏東=南州間發生號誌故障，經號誌單位全力搶修，已於13:30恢復正常</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>今（6）日11時屏東=南州間發生號誌故障，經號誌單位全力搶修，已於13:30恢復正常</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/9/6 下午 2:30</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">今（6）日11時18分起，屏東=南州間發生號誌故障，經號誌單位全力搶修，已於13:30恢復正常！考量今日下午為週休假期收假疏運尖峰，本公司已於今日下午14:00成立一級應變小組及南區應變分組，確保行車疏運正常。</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=3\" title=\"返回上一頁\" type=\"button\">返回上一頁</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 今（6）日11時屏東=南州間發生號誌故障，經號誌單位全力搶修，已於13:30恢復正常 今（6）日11時屏東=南州間發生號誌故障，經號誌單位全力搶修，已於13:30恢復正常 發佈日期：2026/9/6 下午 2:30 今（6）日11時18分起，屏東=南州間發生號誌故障，經號誌單位全力搶修，已於13:30恢復正常！考量今日下午為週休假期收假疏運尖峰，本公司已於今日下午14:00成立一級應變小組及南區應變分組，確保行車疏運正常。 返回上一頁",
+        "content_hash": "md5:b3e591b60660b4f6c2227a06b07b33df",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": "Equipment_Failure",
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [
+            "南州",
+            "屏東"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": "2026-09-06T11:00:00+08:00",
+          "service_type": "normal_train",
+          "service_details": "正常列車服務"
+        }
+      }
+    ],
+    "predicted_resumption_time": null,
+    "actual_resumption_time": null
   }
 ]
