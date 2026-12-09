@@ -155,7 +155,7 @@ Edit `config/settings.yaml` to customize behavior:
 
 ```yaml
 scraper:
-  base_url: "https://www.railway.gov.tw/tra-tip-web/tip/tip009/tip911"
+  base_url: "https://www.trc.com.tw/tra-tip-web/tip/tip009/tip911"
   user_agent: "TRA News Monitor (Research Project - Professor Lin)"
   request_timeout: 30
   retry_attempts: 3
