@@ -192,6 +192,23 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:27.766812+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">車廂寧靜宣導，共同維護乘車品質</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>車廂寧靜宣導，共同維護乘車品質</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2023/3/25 下午 2:51</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">為維護車廂安寧，乘車時敬請將手機或電子用品轉成靜音模式，使用手機請輕聲通話或至通道間接聽，共同維護乘車品質。</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 車廂寧靜宣導，共同維護乘車品質 車廂寧靜宣導，共同維護乘車品質 發佈日期：2023/3/25 下午 2:51 為維護車廂安寧，乘車時敬請將手機或電子用品轉成靜音模式，使用手機請輕聲通話或至通道間接聽，共同維護乘車品質。 返回最新消息",
+        "content_hash": "md5:1af0de91146424c7068a65e4375b985a",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -315,6 +332,23 @@
         "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用)</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用)</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2022/3/18 上午 10:02</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用)</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回上一頁\" type=\"button\">返回上一頁</a>\n</div>\n</div>",
         "content_text": "::: 首頁 最新消息 臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用) 臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用) 發佈日期：2022/3/18 上午 10:02 臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用) 返回上一頁",
         "content_hash": "md5:9ab1514690796372e49dbb0e89a23532",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:28.790244+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用)</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用)</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2022/3/18 上午 10:02</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用)</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用) 臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用) 發佈日期：2022/3/18 上午 10:02 臺鐵緊急聯絡電話「1933」(僅限發現軌道、平交道、橋樑及隧道有障礙物通報專用) 返回最新消息",
+        "content_hash": "md5:ce5f0b70a7f4c591fe02c8b4f89f3c5a",
         "extracted_data": {
           "report_version": null,
           "event_type": null,
@@ -15198,6 +15232,23 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:24.877988+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵公司官網網址更新並行啟用說明</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵公司官網網址更新並行啟用說明</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/5/20 上午 9:32</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">配合臺鐵公司化進程並提升整體資訊服務品質，本公司官網將進行網址更新作業。<br/>自 2026 年 7 月 1 日起，新網址（www.trc.com.tw）將正式啟用，並與舊網址（www.railway.gov.tw）併行服務，舊網址預計於 2027 年1 月 1 日停止運作；<br/>併行期間，原官網各項功能與資訊服務均維持正常服務，新官網亦將陸續整合並提供更趨完善的服務內容，敬請旅客多加利用新網址，以獲取更優質的資訊體驗。<br/><br/></div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 臺鐵公司官網網址更新並行啟用說明 臺鐵公司官網網址更新並行啟用說明 發佈日期：2026/5/20 上午 9:32 配合臺鐵公司化進程並提升整體資訊服務品質，本公司官網將進行網址更新作業。 自 2026 年 7 月 1 日起，新網址（www.trc.com.tw）將正式啟用，並與舊網址（www.railway.gov.tw）併行服務，舊網址預計於 2027 年1 月 1 日停止運作； 併行期間，原官網各項功能與資訊服務均維持正常服務，新官網亦將陸續整合並提供更趨完善的服務內容，敬請旅客多加利用新網址，以獲取更優質的資訊體驗。 返回最新消息",
+        "content_hash": "md5:c6698798f8d84884c679633cdb5ccbb2",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -28592,6 +28643,35 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:25.784438+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵公司為優化六家線轉乘時間及提升服務效能 自115年12月29日起進行時刻微調</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵公司為優化六家線轉乘時間及提升服務效能 自115年12月29日起進行時刻微調</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/11/25 上午 9:00</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　臺鐵公司為提升北部、中部地區及六家線之短途旅運服務，自115年12月29日(星期二)起進行列車時刻微調，本次調整重點如下：<br/><br/>　　一、六家線轉乘再優化：為考量旅客往返高鐵新竹站之轉乘需求、步行與候車時間，針對上、下午尖峰時間重新調整營運模式，提升與高鐵班次之配合度，共調整28列次(含內灣線2列次)。<br/><br/>　　二、提升樹林、臺北、七堵通勤尖峰運能：於週一至週五上午通勤尖峰時段增開樹林07:25開往七堵1002次區間快車1列次。<br/><br/>　　三、中部都會區增班：為縮短班距減少等候時間，每日增開彰化=三義間區間快車2列次，調整後山線區間車運能提升2.2%。<br/><br/>　　四、為擴大服務範圍並考量整體行車順暢，部分列車增加停靠站及區間(快)車延長行駛，提升服務效能。<br/><br/>　　本次時刻微調共調整81列次，其中變動在5分鐘以上班次計23列次，相關列車車次、時刻，即日起可於臺鐵公司官網及「台鐵e訂通」APP查詢，各車站將加強宣傳及公告，亦請各位旅客多加留意。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/5a954f3d-057d-43f7-82e1-224c0051c2e1\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-附件-1229時刻微調.pdf\" type=\"submit\">附件-1229時刻微調.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 臺鐵公司為優化六家線轉乘時間及提升服務效能 自115年12月29日起進行時刻微調 臺鐵公司為優化六家線轉乘時間及提升服務效能 自115年12月29日起進行時刻微調 發佈日期：2026/11/25 上午 9:00 臺鐵公司為提升北部、中部地區及六家線之短途旅運服務，自115年12月29日(星期二)起進行列車時刻微調，本次調整重點如下： 一、六家線轉乘再優化：為考量旅客往返高鐵新竹站之轉乘需求、步行與候車時間，針對上、下午尖峰時間重新調整營運模式，提升與高鐵班次之配合度，共調整28列次(含內灣線2列次)。 二、提升樹林、臺北、七堵通勤尖峰運能：於週一至週五上午通勤尖峰時段增開樹林07:25開往七堵1002次區間快車1列次。 三、中部都會區增班：為縮短班距減少等候時間，每日增開彰化=三義間區間快車2列次，調整後山線區間車運能提升2.2%。 四、為擴大服務範圍並考量整體行車順暢，部分列車增加停靠站及區間(快)車延長行駛，提升服務效能。 本次時刻微調共調整81列次，其中變動在5分鐘以上班次計23列次，相關列車車次、時刻，即日起可於臺鐵公司官網及「台鐵e訂通」APP查詢，各車站將加強宣傳及公告，亦請各位旅客多加留意。 附件下載： 附件-1229時刻微調.pdf 返回最新消息",
+        "content_hash": "md5:f57e613849b81d681fd67654e5aff3dd",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": "Partial_Operation",
+          "affected_lines": [
+            "內灣線",
+            "六家線"
+          ],
+          "affected_stations": [
+            "彰化",
+            "七堵",
+            "六家",
+            "三義",
+            "樹林",
+            "臺北",
+            "內灣",
+            "新竹"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -28909,6 +28989,23 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:43.817203+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">115年第27屆交通部金路獎</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>115年第27屆交通部金路獎</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/2 下午 2:33</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">115年第27屆交通部金路獎，並連結於https://golden-road-award.com/</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 115年第27屆交通部金路獎 115年第27屆交通部金路獎 發佈日期：2026/12/2 下午 2:33 115年第27屆交通部金路獎，並連結於https://golden-road-award.com/ 返回最新消息",
+        "content_hash": "md5:e8915f9ee16a60a99b4775d754a9fe30",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -29004,6 +29101,25 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:41.807930+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">「臺鐵公司「高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請」</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>「臺鐵公司「高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請」</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/4 上午 8:54</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">臺鐵公司辦理「高雄市高雄車站旅館大樓增、改、修建營運移轉案」自115年12月4日(五)起公告招商，於116年2月1日(一)下午5時截止收件，為使潛在投資人更進一步瞭解本案，臺鐵公司預計於今(115)年12月下旬舉辦招商說明會，說明會詳情屆時將另行公告於本公司官網，敬邀各界踴躍參與投資。<br/>如欲瞭解更多招商資訊者，可逕行至財政部促進民間參與公共建設資訊網（https://ppp.mof.gov.tw/pmof/index )免費下載本案招商文件，敬邀各界投資人踴躍提出申請。<br/></div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 「臺鐵公司「高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請」 「臺鐵公司「高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請」 發佈日期：2026/12/4 上午 8:54 臺鐵公司辦理「高雄市高雄車站旅館大樓增、改、修建營運移轉案」自115年12月4日(五)起公告招商，於116年2月1日(一)下午5時截止收件，為使潛在投資人更進一步瞭解本案，臺鐵公司預計於今(115)年12月下旬舉辦招商說明會，說明會詳情屆時將另行公告於本公司官網，敬邀各界踴躍參與投資。 如欲瞭解更多招商資訊者，可逕行至財政部促進民間參與公共建設資訊網（https://ppp.mof.gov.tw/pmof/index )免費下載本案招商文件，敬邀各界投資人踴躍提出申請。 返回最新消息",
+        "content_hash": "md5:509a6cd50015f3e088313307bf583742",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [
+            "高雄"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -29025,6 +29141,25 @@
         "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">富岡站兩鐵業務暫停公告</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>富岡站兩鐵業務暫停公告</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/5 上午 12:00</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">為維護一般旅客乘車權益，擬自115年12月5日0時起至12月20日24時止，暫停富岡站各兩鐵列車之自行車上下車業務。</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回上一頁\" type=\"button\">返回上一頁</a>\n</div>\n</div>",
         "content_text": "::: 首頁 最新消息 富岡站兩鐵業務暫停公告 富岡站兩鐵業務暫停公告 發佈日期：2026/12/5 上午 12:00 為維護一般旅客乘車權益，擬自115年12月5日0時起至12月20日24時止，暫停富岡站各兩鐵列車之自行車上下車業務。 返回上一頁",
         "content_hash": "md5:232c65667b8b434d181ca14c285122b6",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": "Suspended",
+          "affected_lines": [],
+          "affected_stations": [
+            "富岡"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:40.755963+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">富岡站兩鐵業務暫停公告</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>富岡站兩鐵業務暫停公告</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/5 上午 12:00</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">為維護一般旅客乘車權益，擬自115年12月5日0時起至12月20日24時止，暫停富岡站各兩鐵列車之自行車上下車業務。</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 富岡站兩鐵業務暫停公告 富岡站兩鐵業務暫停公告 發佈日期：2026/12/5 上午 12:00 為維護一般旅客乘車權益，擬自115年12月5日0時起至12月20日24時止，暫停富岡站各兩鐵列車之自行車上下車業務。 返回最新消息",
+        "content_hash": "md5:71358ac1a3260b188bfb7711572e2edf",
         "extracted_data": {
           "report_version": null,
           "event_type": null,
@@ -29137,6 +29272,26 @@
           "affected_stations": [
             "永康",
             "新市"
+          ],
+          "predicted_resumption_time": "2026-12-05T11:30:00+08:00",
+          "actual_resumption_time": "2026-12-05T11:30:00+08:00",
+          "service_type": "partial_operation",
+          "service_details": "單線行車"
+        }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:38.775007+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">今(12/5)日上午新市=永康間東正線電車線脫落3處， 西正線受損電車線已於11時30分搶通，恢復單線雙向行車</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>今(12/5)日上午新市=永康間東正線電車線脫落3處， 西正線受損電車線已於11時30分搶通，恢復單線雙向行車</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/5 下午 1:50</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">一. 發生時間：115年12月5日8時15分。<br/>二. 發生地點：新市=永康間。<br/>三. 最新搶修及運轉情形：<br/>(一) 經本公司電力單位動員全力搶修，新市=永康間西正線於11時30分搶通，即時起該區間恢復「單線雙向行車」。<br/>(二) 東正線目前仍持續由現場人員搶修中，預估明(12/6)日首班車前搶修完成。<br/>(三) 受限於單線運轉，行經該區間之上下行對號列車延誤約20分鐘，部分區間車有截短或停駛情形，造成旅客不便，臺鐵公司深致歉忱。<br/>四. 退、換票及改乘相關訊息：<br/>(一) 旅客預定乘車班次因受電車線故障影響，致列車達晚點退費標準，得自乘車日起一年內，持車票至各車站售票窗口辦理退費，免收退票手續費。<br/>(二) 因受電車線故障影響而中止乘車之旅客，得憑票自發生日起一年內請求退還票價，並免收退票手續費。<br/>(三) 使用信用卡購票旅客，可於乘車日起一年內，持原信用卡及車票正本，至各車站辦理退費至信用卡帳戶。<br/>五. 乘客出門前，詢問列車最新運行資訊請洽：<br/>(一) 臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip)<br/>(二) 臺鐵24小時旅客服務電話：(02)2191-0096、<br/>0800-765-888(免付費電話，行動電話無法撥打)。<br/>(三) 各就近車站(臺鐵官方網站有各車站聯絡</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 今(12/5)日上午新市=永康間東正線電車線脫落3處， 西正線受損電車線已於11時30分搶通，恢復單線雙向行車 今(12/5)日上午新市=永康間東正線電車線脫落3處， 西正線受損電車線已於11時30分搶通，恢復單線雙向行車 發佈日期：2026/12/5 下午 1:50 一. 發生時間：115年12月5日8時15分。 二. 發生地點：新市=永康間。 三. 最新搶修及運轉情形： (一) 經本公司電力單位動員全力搶修，新市=永康間西正線於11時30分搶通，即時起該區間恢復「單線雙向行車」。 (二) 東正線目前仍持續由現場人員搶修中，預估明(12/6)日首班車前搶修完成。 (三) 受限於單線運轉，行經該區間之上下行對號列車延誤約20分鐘，部分區間車有截短或停駛情形，造成旅客不便，臺鐵公司深致歉忱。 四. 退、換票及改乘相關訊息： (一) 旅客預定乘車班次因受電車線故障影響，致列車達晚點退費標準，得自乘車日起一年內，持車票至各車站售票窗口辦理退費，免收退票手續費。 (二) 因受電車線故障影響而中止乘車之旅客，得憑票自發生日起一年內請求退還票價，並免收退票手續費。 (三) 使用信用卡購票旅客，可於乘車日起一年內，持原信用卡及車票正本，至各車站辦理退費至信用卡帳戶。 五. 乘客出門前，詢問列車最新運行資訊請洽： (一) 臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip) (二) 臺鐵24小時旅客服務電話：(02)2191-0096、 0800-765-888(免付費電話，行動電話無法撥打)。 (三) 各就近車站(臺鐵官方網站有各車站聯絡 返回最新消息",
+        "content_hash": "md5:34d6abf4fae4d2ce203935c1ce65cfdc",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": "Equipment_Failure",
+          "status": "Suspended",
+          "affected_lines": [],
+          "affected_stations": [
+            "新市",
+            "永康"
           ],
           "predicted_resumption_time": "2026-12-05T11:30:00+08:00",
           "actual_resumption_time": "2026-12-05T11:30:00+08:00",
@@ -29341,6 +29496,23 @@
         "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵公司舉辦「誠信經營與永續發展 土地資產活化論壇」　攜手構築廉能透明投資環境</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵公司舉辦「誠信經營與永續發展 土地資產活化論壇」　攜手構築廉能透明投資環境</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/7 下午 6:30</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　為強化產業界對於誠信治理的關注與重視，臺鐵公司今(7)日在交通部指導下，於集思仁杭會議中心舉辦「115年誠信經營與永續發展 土地資產活化論壇」，本次論壇邀集產、官、學界代表及土地資產活化業務夥伴與承辦同仁等百餘人共同參與，探討如何以誠信創造企業價值，達成土地資產活化最大效益，共創透明、公正且專業的商業環境。<br/><br/>　　論壇由交通部伍勝園政務次長、臺鐵公司馮輝昇總經理親臨致詞，並與中華民國不動產建築開發商業同業公會全國聯合會于俊明秘書長及國內各大土地開發產業高階主管共襄盛舉，展現政府攜手企業履行誠信承諾之決心。<br/><br/>　　交通部伍勝園政務次長表示，鐵路作為臺灣交通骨幹，臺鐵不僅承載著百年的歷史記憶，更擁有遍布全臺、極具價值的土地資源。如何讓這些資產活出新生命，帶動地方產業與城市的整體轉型，是交通部與臺鐵共同面臨的重要課題。而在活化土地的過程中，唯有把握「誠信經營」與「永續發展」兩大核心關鍵，建立透明公正的合作機制，才能經得起社會的監督，並達成與城市共生、與地方共榮，落實 ESG 永續之目標，使百年臺鐵蛻變為現代化、國際化的韌性企業。<br/><br/>　　臺鐵公司馮輝昇總經理指出，「資產開發」在臺鐵轉型中扮演著活化土地資源的關鍵角色；透過車站場域的深度活化，將車站與周邊發展緊密結合，不僅帶動地方繁榮，更期盼為國人打造「到站就到家」的便利生活圈。馮總經理強調，推動深度的公私協力，其根基在於「誠信」與「專業」。為此，臺鐵對內要求同仁以身作則、恪遵道德行為規範，對外則攜手契約廠商履行誠信承諾，將誠信治理深植於每個合作環節，致力建構廉能、透明且具有韌性的投資環境。<br/><br/>　　本次論壇由財政部推動促參司童偉碩副司長、中華民國不動產建築開發商業同業公會全國聯合會于俊明秘書長、基業法律事務所葉張基律師以及台灣透明組織葉一璋理事長分別以「從促參機制看誠信履約與風險防範」、「建構公私互信的土地資產活化與永續經營」、「促參案與都更案之爭議及解決機制」及「公私協力土地開發的廉能解方」為主題進行演講，分享誠信法遵與公私互信之實務經驗。此外，由臺鐵公司馮輝昇總經理擔任主持人，與專題演講者進行綜合座談，從招商策略、行政透明及實務運用等面向，深入探討土地資產活化業務的誠信治理與風險因應策略。<br/><br/>　　透過本次針對「資產開發」與「誠信經營」的深度意見交流，臺鐵公司充分展現跨部會攜手企業履行誠信承諾之決心。未來臺鐵將持續深化企業誠信與法令遵循，與各界夥伴共同打造專業、透明且具備誠信的產業生態圈。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/b6c6558f-1fb3-4c96-9b6f-930813584d96\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-新聞照片.pdf\" type=\"submit\">新聞照片.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回上一頁\" type=\"button\">返回上一頁</a>\n</div>\n</div>",
         "content_text": "::: 首頁 最新消息 臺鐵公司舉辦「誠信經營與永續發展 土地資產活化論壇」　攜手構築廉能透明投資環境 臺鐵公司舉辦「誠信經營與永續發展 土地資產活化論壇」　攜手構築廉能透明投資環境 發佈日期：2026/12/7 下午 6:30 為強化產業界對於誠信治理的關注與重視，臺鐵公司今(7)日在交通部指導下，於集思仁杭會議中心舉辦「115年誠信經營與永續發展 土地資產活化論壇」，本次論壇邀集產、官、學界代表及土地資產活化業務夥伴與承辦同仁等百餘人共同參與，探討如何以誠信創造企業價值，達成土地資產活化最大效益，共創透明、公正且專業的商業環境。 論壇由交通部伍勝園政務次長、臺鐵公司馮輝昇總經理親臨致詞，並與中華民國不動產建築開發商業同業公會全國聯合會于俊明秘書長及國內各大土地開發產業高階主管共襄盛舉，展現政府攜手企業履行誠信承諾之決心。 交通部伍勝園政務次長表示，鐵路作為臺灣交通骨幹，臺鐵不僅承載著百年的歷史記憶，更擁有遍布全臺、極具價值的土地資源。如何讓這些資產活出新生命，帶動地方產業與城市的整體轉型，是交通部與臺鐵共同面臨的重要課題。而在活化土地的過程中，唯有把握「誠信經營」與「永續發展」兩大核心關鍵，建立透明公正的合作機制，才能經得起社會的監督，並達成與城市共生、與地方共榮，落實 ESG 永續之目標，使百年臺鐵蛻變為現代化、國際化的韌性企業。 臺鐵公司馮輝昇總經理指出，「資產開發」在臺鐵轉型中扮演著活化土地資源的關鍵角色；透過車站場域的深度活化，將車站與周邊發展緊密結合，不僅帶動地方繁榮，更期盼為國人打造「到站就到家」的便利生活圈。馮總經理強調，推動深度的公私協力，其根基在於「誠信」與「專業」。為此，臺鐵對內要求同仁以身作則、恪遵道德行為規範，對外則攜手契約廠商履行誠信承諾，將誠信治理深植於每個合作環節，致力建構廉能、透明且具有韌性的投資環境。 本次論壇由財政部推動促參司童偉碩副司長、中華民國不動產建築開發商業同業公會全國聯合會于俊明秘書長、基業法律事務所葉張基律師以及台灣透明組織葉一璋理事長分別以「從促參機制看誠信履約與風險防範」、「建構公私互信的土地資產活化與永續經營」、「促參案與都更案之爭議及解決機制」及「公私協力土地開發的廉能解方」為主題進行演講，分享誠信法遵與公私互信之實務經驗。此外，由臺鐵公司馮輝昇總經理擔任主持人，與專題演講者進行綜合座談，從招商策略、行政透明及實務運用等面向，深入探討土地資產活化業務的誠信治理與風險因應策略。 透過本次針對「資產開發」與「誠信經營」的深度意見交流，臺鐵公司充分展現跨部會攜手企業履行誠信承諾之決心。未來臺鐵將持續深化企業誠信與法令遵循，與各界夥伴共同打造專業、透明且具備誠信的產業生態圈。 附件下載： 新聞照片.pdf 返回上一頁",
         "content_hash": "md5:027850f20f2a0977939d1e35af912ea8",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:35.778171+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵公司舉辦「誠信經營與永續發展 土地資產活化論壇」　攜手構築廉能透明投資環境</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵公司舉辦「誠信經營與永續發展 土地資產活化論壇」　攜手構築廉能透明投資環境</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/7 下午 6:30</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　為強化產業界對於誠信治理的關注與重視，臺鐵公司今(7)日在交通部指導下，於集思仁杭會議中心舉辦「115年誠信經營與永續發展 土地資產活化論壇」，本次論壇邀集產、官、學界代表及土地資產活化業務夥伴與承辦同仁等百餘人共同參與，探討如何以誠信創造企業價值，達成土地資產活化最大效益，共創透明、公正且專業的商業環境。<br/><br/>　　論壇由交通部伍勝園政務次長、臺鐵公司馮輝昇總經理親臨致詞，並與中華民國不動產建築開發商業同業公會全國聯合會于俊明秘書長及國內各大土地開發產業高階主管共襄盛舉，展現政府攜手企業履行誠信承諾之決心。<br/><br/>　　交通部伍勝園政務次長表示，鐵路作為臺灣交通骨幹，臺鐵不僅承載著百年的歷史記憶，更擁有遍布全臺、極具價值的土地資源。如何讓這些資產活出新生命，帶動地方產業與城市的整體轉型，是交通部與臺鐵共同面臨的重要課題。而在活化土地的過程中，唯有把握「誠信經營」與「永續發展」兩大核心關鍵，建立透明公正的合作機制，才能經得起社會的監督，並達成與城市共生、與地方共榮，落實 ESG 永續之目標，使百年臺鐵蛻變為現代化、國際化的韌性企業。<br/><br/>　　臺鐵公司馮輝昇總經理指出，「資產開發」在臺鐵轉型中扮演著活化土地資源的關鍵角色；透過車站場域的深度活化，將車站與周邊發展緊密結合，不僅帶動地方繁榮，更期盼為國人打造「到站就到家」的便利生活圈。馮總經理強調，推動深度的公私協力，其根基在於「誠信」與「專業」。為此，臺鐵對內要求同仁以身作則、恪遵道德行為規範，對外則攜手契約廠商履行誠信承諾，將誠信治理深植於每個合作環節，致力建構廉能、透明且具有韌性的投資環境。<br/><br/>　　本次論壇由財政部推動促參司童偉碩副司長、中華民國不動產建築開發商業同業公會全國聯合會于俊明秘書長、基業法律事務所葉張基律師以及台灣透明組織葉一璋理事長分別以「從促參機制看誠信履約與風險防範」、「建構公私互信的土地資產活化與永續經營」、「促參案與都更案之爭議及解決機制」及「公私協力土地開發的廉能解方」為主題進行演講，分享誠信法遵與公私互信之實務經驗。此外，由臺鐵公司馮輝昇總經理擔任主持人，與專題演講者進行綜合座談，從招商策略、行政透明及實務運用等面向，深入探討土地資產活化業務的誠信治理與風險因應策略。<br/><br/>　　透過本次針對「資產開發」與「誠信經營」的深度意見交流，臺鐵公司充分展現跨部會攜手企業履行誠信承諾之決心。未來臺鐵將持續深化企業誠信與法令遵循，與各界夥伴共同打造專業、透明且具備誠信的產業生態圈。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/b6c6558f-1fb3-4c96-9b6f-930813584d96\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-新聞照片.pdf\" type=\"submit\">新聞照片.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 臺鐵公司舉辦「誠信經營與永續發展 土地資產活化論壇」　攜手構築廉能透明投資環境 臺鐵公司舉辦「誠信經營與永續發展 土地資產活化論壇」　攜手構築廉能透明投資環境 發佈日期：2026/12/7 下午 6:30 為強化產業界對於誠信治理的關注與重視，臺鐵公司今(7)日在交通部指導下，於集思仁杭會議中心舉辦「115年誠信經營與永續發展 土地資產活化論壇」，本次論壇邀集產、官、學界代表及土地資產活化業務夥伴與承辦同仁等百餘人共同參與，探討如何以誠信創造企業價值，達成土地資產活化最大效益，共創透明、公正且專業的商業環境。 論壇由交通部伍勝園政務次長、臺鐵公司馮輝昇總經理親臨致詞，並與中華民國不動產建築開發商業同業公會全國聯合會于俊明秘書長及國內各大土地開發產業高階主管共襄盛舉，展現政府攜手企業履行誠信承諾之決心。 交通部伍勝園政務次長表示，鐵路作為臺灣交通骨幹，臺鐵不僅承載著百年的歷史記憶，更擁有遍布全臺、極具價值的土地資源。如何讓這些資產活出新生命，帶動地方產業與城市的整體轉型，是交通部與臺鐵共同面臨的重要課題。而在活化土地的過程中，唯有把握「誠信經營」與「永續發展」兩大核心關鍵，建立透明公正的合作機制，才能經得起社會的監督，並達成與城市共生、與地方共榮，落實 ESG 永續之目標，使百年臺鐵蛻變為現代化、國際化的韌性企業。 臺鐵公司馮輝昇總經理指出，「資產開發」在臺鐵轉型中扮演著活化土地資源的關鍵角色；透過車站場域的深度活化，將車站與周邊發展緊密結合，不僅帶動地方繁榮，更期盼為國人打造「到站就到家」的便利生活圈。馮總經理強調，推動深度的公私協力，其根基在於「誠信」與「專業」。為此，臺鐵對內要求同仁以身作則、恪遵道德行為規範，對外則攜手契約廠商履行誠信承諾，將誠信治理深植於每個合作環節，致力建構廉能、透明且具有韌性的投資環境。 本次論壇由財政部推動促參司童偉碩副司長、中華民國不動產建築開發商業同業公會全國聯合會于俊明秘書長、基業法律事務所葉張基律師以及台灣透明組織葉一璋理事長分別以「從促參機制看誠信履約與風險防範」、「建構公私互信的土地資產活化與永續經營」、「促參案與都更案之爭議及解決機制」及「公私協力土地開發的廉能解方」為主題進行演講，分享誠信法遵與公私互信之實務經驗。此外，由臺鐵公司馮輝昇總經理擔任主持人，與專題演講者進行綜合座談，從招商策略、行政透明及實務運用等面向，深入探討土地資產活化業務的誠信治理與風險因應策略。 透過本次針對「資產開發」與「誠信經營」的深度意見交流，臺鐵公司充分展現跨部會攜手企業履行誠信承諾之決心。未來臺鐵將持續深化企業誠信與法令遵循，與各界夥伴共同打造專業、透明且具備誠信的產業生態圈。 附件下載： 新聞照片.pdf 返回最新消息",
+        "content_hash": "md5:c8c56ae73d6b292c7f83b8724bd5a115",
         "extracted_data": {
           "report_version": null,
           "event_type": null,
@@ -29565,6 +29737,26 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:32.784283+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">匯聚愛心照亮萬華！ 台北凱達攜手臺鐵再度打造聖誕愛心市集 歲末暖心公益盛會 12/11萬華車站大廳溫馨登場</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>匯聚愛心照亮萬華！ 台北凱達攜手臺鐵再度打造聖誕愛心市集 歲末暖心公益盛會 12/11萬華車站大廳溫馨登場</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/10 下午 3:00</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　歲末年終、聖誕將至，在這個充滿祝福的季節裡，為推動在地公益參與並展現萬華人文風采，台北凱達大飯店與國營臺灣鐵路股份有限公司再度攜手舉辦「冬日送暖・愛在萬華」聖誕義賣市集，活動將於2026年12月11日（五）下午1時至6時在萬華車站大廳溫馨登場。本次市集延續「溫暖萬華、公益同行」的主題，結合飯店餐飲、伴手禮、品牌商品及同仁捐贈物資，將愛心化為實際行動，邀請民眾在充滿歷史風華的萬華車站，共同迎接溫馨的聖誕佳節。<br/><br/>        本次活動由臺鐵公司與台北凱達大飯店共同舉辦，結合萬華地區的人文底蘊與車站場域特色，將萬華車站打造成充滿暖意的公益市集。民眾可搭乘臺鐵列車抵達，出站即可參與義賣，體驗一場結合在地文化與現代公益的歲末盛會。<br/><br/>市集亮點一覽：暖心美食 × 經典伴手禮 × 愛心寶藏齊聚<br/>•暖心佳餚與節慶伴手禮：台北凱達大飯店主廚團隊特別準備多款冬季熱銷美食與節慶伴手禮，包括：酥香可口的「蔥燒酥」、鬆軟綿密的「檸檬磅蛋糕」，以及經典伴手禮「蘿蔔絲酥餅」等熱銷品項讓民眾搶先預購。義賣現場也會供應多樣暖胃又暖心的佳餚，如：「鴛鴦炒粉」，及榮獲麻油料理冠軍的「老火甘蔗頭麻油雞料理包」、「滷肉飯醬」與「黑蒜燒賣」等多樣化的商品選擇，讓民眾不但能享受現場美食，也能把台北凱達招牌料理帶回家。<br/><br/>•愛心寶藏：現場將設有台北凱達大飯店全體同仁所捐贈全新或鮮少使用的二手物品，民眾在尋找生活「寶藏」的同時，也能賦予物品新的價值與生命。同時，現場還有多家知名廠商：美津濃、百祿、阿嬤的配方、MELISSA、得嘉野、川業肉圓、KOZI、布田、協興蛋業、艋舺大豐、愛地瓜、萬華街區發展協會、台北市萬華老城人文推廣協會、宏道運動發展基金會及見賢思琪教育基金會也積極參與此次活動，提供多款暢銷的特色商品，如：川業肉圓的熱肉圓、得嘉野的招牌紫薯總匯三明治、愛地瓜的烤地瓜布蕾、旺旺屋&amp;咖啡帶的美式咖啡等，讓市集內容更加多元精彩，歡迎大家來到現場一窺究竟！<br/><br/>        本次聖誕愛心市集將於2026年12月11日（五）下午1時至6時在萬華車站大廳登場。「冬日送暖・愛在萬華」聖誕義賣市集所有義賣所得，扣除必要成本後將全額捐贈予台北市朝陽社會關懷協會及其他公益團體，用於弱勢家庭扶助與社區照護服務，期望讓每一分善款都能發揮實質效益，將城市的溫暖傳遞到需要關懷的角落。</div>\n<div class=\"img-container\">\n<a href=\"/tra-tip-web/tip/file/f25c02f3-1cd1-4218-b2bb-b0ac15e97f56\" target=\"_blank\">\n<img alt=\"凱達聖誕義賣DM.jpg\" src=\"https://tip-tr4cdn.cdn.hinet.net/tra-tip-web/tip/img/f25c02f3-1cd1-4218-b2bb-b0ac15e97f56/360x270\" title=\"另開視窗下載-凱達聖誕義賣DM.jpg\"/>\n</a>\n</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 匯聚愛心照亮萬華！ 台北凱達攜手臺鐵再度打造聖誕愛心市集 歲末暖心公益盛會 12/11萬華車站大廳溫馨登場 匯聚愛心照亮萬華！ 台北凱達攜手臺鐵再度打造聖誕愛心市集 歲末暖心公益盛會 12/11萬華車站大廳溫馨登場 發佈日期：2026/12/10 下午 3:00 歲末年終、聖誕將至，在這個充滿祝福的季節裡，為推動在地公益參與並展現萬華人文風采，台北凱達大飯店與國營臺灣鐵路股份有限公司再度攜手舉辦「冬日送暖・愛在萬華」聖誕義賣市集，活動將於2026年12月11日（五）下午1時至6時在萬華車站大廳溫馨登場。本次市集延續「溫暖萬華、公益同行」的主題，結合飯店餐飲、伴手禮、品牌商品及同仁捐贈物資，將愛心化為實際行動，邀請民眾在充滿歷史風華的萬華車站，共同迎接溫馨的聖誕佳節。 本次活動由臺鐵公司與台北凱達大飯店共同舉辦，結合萬華地區的人文底蘊與車站場域特色，將萬華車站打造成充滿暖意的公益市集。民眾可搭乘臺鐵列車抵達，出站即可參與義賣，體驗一場結合在地文化與現代公益的歲末盛會。 市集亮點一覽：暖心美食 × 經典伴手禮 × 愛心寶藏齊聚 •暖心佳餚與節慶伴手禮：台北凱達大飯店主廚團隊特別準備多款冬季熱銷美食與節慶伴手禮，包括：酥香可口的「蔥燒酥」、鬆軟綿密的「檸檬磅蛋糕」，以及經典伴手禮「蘿蔔絲酥餅」等熱銷品項讓民眾搶先預購。義賣現場也會供應多樣暖胃又暖心的佳餚，如：「鴛鴦炒粉」，及榮獲麻油料理冠軍的「老火甘蔗頭麻油雞料理包」、「滷肉飯醬」與「黑蒜燒賣」等多樣化的商品選擇，讓民眾不但能享受現場美食，也能把台北凱達招牌料理帶回家。 •愛心寶藏：現場將設有台北凱達大飯店全體同仁所捐贈全新或鮮少使用的二手物品，民眾在尋找生活「寶藏」的同時，也能賦予物品新的價值與生命。同時，現場還有多家知名廠商：美津濃、百祿、阿嬤的配方、MELISSA、得嘉野、川業肉圓、KOZI、布田、協興蛋業、艋舺大豐、愛地瓜、萬華街區發展協會、台北市萬華老城人文推廣協會、宏道運動發展基金會及見賢思琪教育基金會也積極參與此次活動，提供多款暢銷的特色商品，如：川業肉圓的熱肉圓、得嘉野的招牌紫薯總匯三明治、愛地瓜的烤地瓜布蕾、旺旺屋&咖啡帶的美式咖啡等，讓市集內容更加多元精彩，歡迎大家來到現場一窺究竟！ 本次聖誕愛心市集將於2026年12月11日（五）下午1時至6時在萬華車站大廳登場。「冬日送暖・愛在萬華」聖誕義賣市集所有義賣所得，扣除必要成本後將全額捐贈予台北市朝陽社會關懷協會及其他公益團體，用於弱勢家庭扶助與社區照護服務，期望讓每一分善款都能發揮實質效益，將城市的溫暖傳遞到需要關懷的角落。 返回最新消息",
+        "content_hash": "md5:be78b876f3c4c4ace4e7aed358b0beea",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [
+            "台北",
+            "萬華"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -29629,6 +29821,23 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:31.779417+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵青少年優惠12月15日起開放訂票 最高可享指定車次全票票價五折</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵青少年優惠12月15日起開放訂票 最高可享指定車次全票票價五折</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/11 下午 2:58</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　為鼓勵青年學子多加利用鐵路運輸往返就學、返鄉及旅遊，將現行大專校院學生優惠方案擴大實施對象，納入乘車日年滿12歲、未滿19歲的青少年，涵蓋國中、高中學生年齡層。臺鐵公司自115年12月15日零時起，開放預訂乘車日116年1月12日起的青少年優惠車票，本優惠措施適用於乘車區間50公里以上之對號列車車票，可享指定對號車次全票票價5折、7折或8折優惠。<br/><br/>　　各車次優惠座位數將依列車運能及客座利用情形配置，以兼顧優惠效益及整體運能運用。旅客可透過臺鐵公司官網、台鐵e訂通APP、四大超商、車站售票窗口及自動售票機等通路辦理訂票及取票。<br/><br/>　　為維護優惠措施公平性，符合青少年資格之旅客乘車時須攜帶本人附有照片及出生年月日之有效身分證件正本（如身分證、健保卡、護照或居留證），並主動出示車票及證件供查驗。此外，騰雲座艙、自由座、無座票及鐵公路聯運票不適用優惠，且不得與臺鐵公司其他折扣方案併同使用。優惠適用車次、折扣內容、優惠座位數及相關規定，均以臺鐵公司最新公告為準。<br/><br/>　　臺鐵公司表示，擴大優惠後，青少年與大專校院學生可依相同方式訂購優惠車票，出遊與返鄉的交通選擇更多，鼓勵更多青年學子選擇安全、舒適且便利的鐵路運輸服務。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/d0eee987-7605-4312-975d-4eb0ba2a5bd6\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-臺鐵青少年優惠12月15日起開放訂票.pdf\" type=\"submit\">臺鐵青少年優惠12月15日起開放訂票.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 臺鐵青少年優惠12月15日起開放訂票 最高可享指定車次全票票價五折 臺鐵青少年優惠12月15日起開放訂票 最高可享指定車次全票票價五折 發佈日期：2026/12/11 下午 2:58 為鼓勵青年學子多加利用鐵路運輸往返就學、返鄉及旅遊，將現行大專校院學生優惠方案擴大實施對象，納入乘車日年滿12歲、未滿19歲的青少年，涵蓋國中、高中學生年齡層。臺鐵公司自115年12月15日零時起，開放預訂乘車日116年1月12日起的青少年優惠車票，本優惠措施適用於乘車區間50公里以上之對號列車車票，可享指定對號車次全票票價5折、7折或8折優惠。 各車次優惠座位數將依列車運能及客座利用情形配置，以兼顧優惠效益及整體運能運用。旅客可透過臺鐵公司官網、台鐵e訂通APP、四大超商、車站售票窗口及自動售票機等通路辦理訂票及取票。 為維護優惠措施公平性，符合青少年資格之旅客乘車時須攜帶本人附有照片及出生年月日之有效身分證件正本（如身分證、健保卡、護照或居留證），並主動出示車票及證件供查驗。此外，騰雲座艙、自由座、無座票及鐵公路聯運票不適用優惠，且不得與臺鐵公司其他折扣方案併同使用。優惠適用車次、折扣內容、優惠座位數及相關規定，均以臺鐵公司最新公告為準。 臺鐵公司表示，擴大優惠後，青少年與大專校院學生可依相同方式訂購優惠車票，出遊與返鄉的交通選擇更多，鼓勵更多青年學子選擇安全、舒適且便利的鐵路運輸服務。 附件下載： 臺鐵青少年優惠12月15日起開放訂票.pdf 返回最新消息",
+        "content_hash": "md5:6c49b978361293e424ca64bc59e9dc74",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -29665,6 +29874,27 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:30.805079+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵南港站公共鋼琴啟用 以音符展現「琴聲啟航．聲動南港」</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵南港站公共鋼琴啟用 以音符展現「琴聲啟航．聲動南港」</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/11 下午 4:30</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　臺鐵南港站今（11）日舉辦「公共鋼琴啟用典禮」，在芙蓉扶輪社支持下，引進高品質鋼琴進駐 B2層大廳，象徵藝術走入城市、走進旅客生活。<br/> <br/>　　臺鐵公司表示，南港站是臺北東區最重要的人流轉運節點之一，不僅象徵區域間移動的脈動，也承載城際間通勤的流動。本次公共鋼琴啟用，以音樂與公益、藝文與生活、和平與希望等核心，透過音樂演出連結城市與旅客，傳遞「音樂連結公益、讓藝文走入日常生活」的理念。<br/><br/>　　本次活動以「Peace is possible，和平，從你我開始」為主題，期盼「讓琴聲拉近距離，讓和平走入日常」。典禮以音樂貫穿全場。開場由偶像劇《心機》主題曲主唱——創作型男黃奕軒演奏、療癒才女張苡宸演唱，為典禮揭開序幕；中央扶青團鋼琴家 Vincent 隨後為公共鋼琴首演，並帶來四手聯彈。接著，現場所有扶輪人 在芙蓉社 PP Susan 領唱下，齊聲合唱《這是咱ㄟ扶輪社》，為鋼琴獻上祝福。 <br/> <br/>　　臺鐵公司指出，未來南港站將持續配合公益文化活動，並以自由彈奏的公共鋼琴，鼓勵旅客以每個琴鍵譜出每段獨特的故事。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/f2517150-e74c-4736-8c31-49477ef07486\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-新聞照片.pdf\" type=\"submit\">新聞照片.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 臺鐵南港站公共鋼琴啟用 以音符展現「琴聲啟航．聲動南港」 臺鐵南港站公共鋼琴啟用 以音符展現「琴聲啟航．聲動南港」 發佈日期：2026/12/11 下午 4:30 臺鐵南港站今（11）日舉辦「公共鋼琴啟用典禮」，在芙蓉扶輪社支持下，引進高品質鋼琴進駐 B2層大廳，象徵藝術走入城市、走進旅客生活。 臺鐵公司表示，南港站是臺北東區最重要的人流轉運節點之一，不僅象徵區域間移動的脈動，也承載城際間通勤的流動。本次公共鋼琴啟用，以音樂與公益、藝文與生活、和平與希望等核心，透過音樂演出連結城市與旅客，傳遞「音樂連結公益、讓藝文走入日常生活」的理念。 本次活動以「Peace is possible，和平，從你我開始」為主題，期盼「讓琴聲拉近距離，讓和平走入日常」。典禮以音樂貫穿全場。開場由偶像劇《心機》主題曲主唱——創作型男黃奕軒演奏、療癒才女張苡宸演唱，為典禮揭開序幕；中央扶青團鋼琴家 Vincent 隨後為公共鋼琴首演，並帶來四手聯彈。接著，現場所有扶輪人 在芙蓉社 PP Susan 領唱下，齊聲合唱《這是咱ㄟ扶輪社》，為鋼琴獻上祝福。 臺鐵公司指出，未來南港站將持續配合公益文化活動，並以自由彈奏的公共鋼琴，鼓勵旅客以每個琴鍵譜出每段獨特的故事。 附件下載： 新聞照片.pdf 返回最新消息",
+        "content_hash": "md5:f6f778dea04294de5d85bc2373cb94ce",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [
+            "和平",
+            "南港",
+            "臺北"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -29686,6 +29916,26 @@
         "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">台北凱達攜手臺鐵公司「聖誕愛心市集」圓滿落幕　萬華車站化身暖心公益站 美食與愛心義賣匯聚人潮　善款捐助弱勢傳遞溫情</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>台北凱達攜手臺鐵公司「聖誕愛心市集」圓滿落幕　萬華車站化身暖心公益站 美食與愛心義賣匯聚人潮　善款捐助弱勢傳遞溫情</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/11 下午 6:30</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　由台北凱達大飯店與國營臺灣鐵路股份有限公司再度攜手舉辦的「冬日送暖・愛在萬華」聖誕義賣市集，於12月11日在萬華車站大廳圓滿落幕。活動現場吸引眾多旅客與在地民眾熱情響應，在充滿歷史風華的車站空間中，共同參與一場結合美食、特色商品與愛心的歲末盛會。<br/><br/>　　本次市集延續「溫暖萬華、公益同行」的主題，現場氣氛溫馨熱絡。台北凱達大飯店主廚團隊帶來的「冠軍老火甘蔗頭麻油雞」、「蔥燒酥」、「鴛鴦炒粉」、「黑蒜燒賣」及「檸檬磅蛋糕」等招牌美食，開賣後便吸引民眾選購，成為現場人氣焦點。此外，由飯店同仁捐贈的「愛心寶藏」二手物資，以及臺鐵夢工場周邊商品、在地商家特色商品，也深受民眾喜愛，現場買氣熱絡。<br/><br/>　　臺鐵公司由資產開發處張育誌副處長及萬華車站胡智傑站長出席響應公益市集，並提供臺鐵夢工場熱門周邊商品參與義賣，為活動增添色彩。<br/><br/>　　感謝各界愛心夥伴與民眾的熱情參與，讓萬華車站不僅是交通樞紐，更成為傳遞城市溫暖的公益場域。本次義賣所得扣除必要成本後，將全額捐贈予台北市朝陽社會關懷協會及相關公益團體，用於支持弱勢家庭扶助與社區照護服務，讓這份聖誕祝福化為實際行動，將溫暖傳遞到社會的每一個角落。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/2dac92c2-417e-41db-93c8-bbe317d7119d\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-新聞照片.pdf\" type=\"submit\">新聞照片.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回上一頁\" type=\"button\">返回上一頁</a>\n</div>\n</div>",
         "content_text": "::: 首頁 最新消息 台北凱達攜手臺鐵公司「聖誕愛心市集」圓滿落幕　萬華車站化身暖心公益站 美食與愛心義賣匯聚人潮　善款捐助弱勢傳遞溫情 台北凱達攜手臺鐵公司「聖誕愛心市集」圓滿落幕　萬華車站化身暖心公益站 美食與愛心義賣匯聚人潮　善款捐助弱勢傳遞溫情 發佈日期：2026/12/11 下午 6:30 由台北凱達大飯店與國營臺灣鐵路股份有限公司再度攜手舉辦的「冬日送暖・愛在萬華」聖誕義賣市集，於12月11日在萬華車站大廳圓滿落幕。活動現場吸引眾多旅客與在地民眾熱情響應，在充滿歷史風華的車站空間中，共同參與一場結合美食、特色商品與愛心的歲末盛會。 本次市集延續「溫暖萬華、公益同行」的主題，現場氣氛溫馨熱絡。台北凱達大飯店主廚團隊帶來的「冠軍老火甘蔗頭麻油雞」、「蔥燒酥」、「鴛鴦炒粉」、「黑蒜燒賣」及「檸檬磅蛋糕」等招牌美食，開賣後便吸引民眾選購，成為現場人氣焦點。此外，由飯店同仁捐贈的「愛心寶藏」二手物資，以及臺鐵夢工場周邊商品、在地商家特色商品，也深受民眾喜愛，現場買氣熱絡。 臺鐵公司由資產開發處張育誌副處長及萬華車站胡智傑站長出席響應公益市集，並提供臺鐵夢工場熱門周邊商品參與義賣，為活動增添色彩。 感謝各界愛心夥伴與民眾的熱情參與，讓萬華車站不僅是交通樞紐，更成為傳遞城市溫暖的公益場域。本次義賣所得扣除必要成本後，將全額捐贈予台北市朝陽社會關懷協會及相關公益團體，用於支持弱勢家庭扶助與社區照護服務，讓這份聖誕祝福化為實際行動，將溫暖傳遞到社會的每一個角落。 附件下載： 新聞照片.pdf 返回上一頁",
         "content_hash": "md5:4846b04f68670bac973fb2efa20e80f0",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [
+            "台北",
+            "萬華"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
+      },
+      {
+        "scraped_at": "2026-12-14T21:19:29.809308+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">台北凱達攜手臺鐵公司「聖誕愛心市集」圓滿落幕　萬華車站化身暖心公益站 美食與愛心義賣匯聚人潮　善款捐助弱勢傳遞溫情</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>台北凱達攜手臺鐵公司「聖誕愛心市集」圓滿落幕　萬華車站化身暖心公益站 美食與愛心義賣匯聚人潮　善款捐助弱勢傳遞溫情</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/11 下午 6:30</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　由台北凱達大飯店與國營臺灣鐵路股份有限公司再度攜手舉辦的「冬日送暖・愛在萬華」聖誕義賣市集，於12月11日在萬華車站大廳圓滿落幕。活動現場吸引眾多旅客與在地民眾熱情響應，在充滿歷史風華的車站空間中，共同參與一場結合美食、特色商品與愛心的歲末盛會。<br/><br/>　　本次市集延續「溫暖萬華、公益同行」的主題，現場氣氛溫馨熱絡。台北凱達大飯店主廚團隊帶來的「冠軍老火甘蔗頭麻油雞」、「蔥燒酥」、「鴛鴦炒粉」、「黑蒜燒賣」及「檸檬磅蛋糕」等招牌美食，開賣後便吸引民眾選購，成為現場人氣焦點。此外，由飯店同仁捐贈的「愛心寶藏」二手物資，以及臺鐵夢工場周邊商品、在地商家特色商品，也深受民眾喜愛，現場買氣熱絡。<br/><br/>　　臺鐵公司由資產開發處張育誌副處長及萬華車站胡智傑站長出席響應公益市集，並提供臺鐵夢工場熱門周邊商品參與義賣，為活動增添色彩。<br/><br/>　　感謝各界愛心夥伴與民眾的熱情參與，讓萬華車站不僅是交通樞紐，更成為傳遞城市溫暖的公益場域。本次義賣所得扣除必要成本後，將全額捐贈予台北市朝陽社會關懷協會及相關公益團體，用於支持弱勢家庭扶助與社區照護服務，讓這份聖誕祝福化為實際行動，將溫暖傳遞到社會的每一個角落。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/2dac92c2-417e-41db-93c8-bbe317d7119d\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-新聞照片.pdf\" type=\"submit\">新聞照片.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 台北凱達攜手臺鐵公司「聖誕愛心市集」圓滿落幕　萬華車站化身暖心公益站 美食與愛心義賣匯聚人潮　善款捐助弱勢傳遞溫情 台北凱達攜手臺鐵公司「聖誕愛心市集」圓滿落幕　萬華車站化身暖心公益站 美食與愛心義賣匯聚人潮　善款捐助弱勢傳遞溫情 發佈日期：2026/12/11 下午 6:30 由台北凱達大飯店與國營臺灣鐵路股份有限公司再度攜手舉辦的「冬日送暖・愛在萬華」聖誕義賣市集，於12月11日在萬華車站大廳圓滿落幕。活動現場吸引眾多旅客與在地民眾熱情響應，在充滿歷史風華的車站空間中，共同參與一場結合美食、特色商品與愛心的歲末盛會。 本次市集延續「溫暖萬華、公益同行」的主題，現場氣氛溫馨熱絡。台北凱達大飯店主廚團隊帶來的「冠軍老火甘蔗頭麻油雞」、「蔥燒酥」、「鴛鴦炒粉」、「黑蒜燒賣」及「檸檬磅蛋糕」等招牌美食，開賣後便吸引民眾選購，成為現場人氣焦點。此外，由飯店同仁捐贈的「愛心寶藏」二手物資，以及臺鐵夢工場周邊商品、在地商家特色商品，也深受民眾喜愛，現場買氣熱絡。 臺鐵公司由資產開發處張育誌副處長及萬華車站胡智傑站長出席響應公益市集，並提供臺鐵夢工場熱門周邊商品參與義賣，為活動增添色彩。 感謝各界愛心夥伴與民眾的熱情參與，讓萬華車站不僅是交通樞紐，更成為傳遞城市溫暖的公益場域。本次義賣所得扣除必要成本後，將全額捐贈予台北市朝陽社會關懷協會及相關公益團體，用於支持弱勢家庭扶助與社區照護服務，讓這份聖誕祝福化為實際行動，將溫暖傳遞到社會的每一個角落。 附件下載： 新聞照片.pdf 返回最新消息",
+        "content_hash": "md5:35c39d777bf4587fcafb8f2d6f3a3e41",
         "extracted_data": {
           "report_version": null,
           "event_type": null,
