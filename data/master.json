@@ -528,6 +528,23 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:14:11.327017+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">旅客攜帶行動電源(含鋰電池可攜式裝置)之安全宣導詞</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>旅客攜帶行動電源(含鋰電池可攜式裝置)之安全宣導詞</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2025/9/24 下午 4:46</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">行動電源安全注意事項<br/>Portable Power Bank Safety Notices<br/>為了守護大家的安全，請配合以下事項：<br/>For everyone's safety, please follow the instructions below.<br/>1.留意(Check):<br/>請留意您的行動電源是否有發熱、膨脹、冒煙或異味等情形。<br/>Please check whether your portable power bank shows signs of overheating, swelling, smoke, or unusual odor.<br/>2.停用(Stop):<br/>若出現異常，請立即停止使用及充電。<br/>使用時請放在目光可及之處，並勿放在行李內。<br/>If any abnormal condition occurs, please stop using and charging it immediately.<br/>Please keep it within sight while in use and do not place it inside luggage.<br/>3.遠離(Separate):<br/>請將行動電源遠離紙張、衣物等易燃物。避免擠壓、碰撞或曝曬高溫。<br/>Keep portable power banks away from paper, clothing, or other flammable items. Avoid squeezing, impact, or exposure to high temperatures.<br/>4.通知(Notify):<br/>若發現異常或有安全疑慮請立即通知車站或列車服務人員。<br/>If you notice any abnormality or safety concern, please inform station staff or train crew immediately.<br/>5.疏散(Evacuation):<br/>請配合現場人員引導疏散及安全處理。<br/>Please follow on-site staff instructions for evacuation and safety measures.<br/><br/></div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 旅客攜帶行動電源(含鋰電池可攜式裝置)之安全宣導詞 旅客攜帶行動電源(含鋰電池可攜式裝置)之安全宣導詞 發佈日期：2025/9/24 下午 4:46 行動電源安全注意事項 Portable Power Bank Safety Notices 為了守護大家的安全，請配合以下事項： For everyone's safety, please follow the instructions below. 1.留意(Check): 請留意您的行動電源是否有發熱、膨脹、冒煙或異味等情形。 Please check whether your portable power bank shows signs of overheating, swelling, smoke, or unusual odor. 2.停用(Stop): 若出現異常，請立即停止使用及充電。 使用時請放在目光可及之處，並勿放在行李內。 If any abnormal condition occurs, please stop using and charging it immediately. Please keep it within sight while in use and do not place it inside luggage. 3.遠離(Separate): 請將行動電源遠離紙張、衣物等易燃物。避免擠壓、碰撞或曝曬高溫。 Keep portable power banks away from paper, clothing, or other flammable items. Avoid squeezing, impact, or exposure to high temperatures. 4.通知(Notify): 若發現異常或有安全疑慮請立即通知車站或列車服務人員。 If you notice any abnormality or safety concern, please inform station staff or train crew immediately. 5.疏散(Evacuation): 請配合現場人員引導疏散及安全處理。 Please follow on-site staff instructions for evacuation and safety measures. 返回最新消息",
+        "content_hash": "md5:1bb99228929821d1e5609daf252302af",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -28930,6 +28947,29 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:14:28.768899+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵公司×觀光署 推出「台灣好湯‧溫泉尋味便當」 溫泉美食、設計款提袋一次收藏</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵公司×觀光署 推出「台灣好湯‧溫泉尋味便當」 溫泉美食、設計款提袋一次收藏</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/3 上午 10:00</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　臺鐵公司攜手交通部觀光署，推出期間限定「台灣好湯・溫泉尋味便當」，將臺灣溫泉文化與地方美食融入旅途餐桌，讓旅客不用遠行，也能透過味蕾感受泡湯後的暖心幸福感。<br/><br/>　　本次便當由臺鐵公司附業營運處臺北餐旅分處主廚精心設計，主食「紫米菇菇溫泉炊飯」以紫米、白米黃金比例混蒸，加入美白菇及香菇，口感溫潤滑順，呈現如同浸潤碳酸氫鈉美人湯後的舒適潤澤感；主菜「泡菜燒肉」嚴選國產臺灣豬，搭配酸香泡菜，營造暖呼呼的溫泉暖身意象。配菜則有金黃綿密的「金沙豆腐佐紅黃甜椒」、融合傳統與創新的北投溫泉酒家經典料理「魷魚螺肉蒜」，以及依季節隨機選用山蘇或過貓等食材的「溫泉野菜」，將山林鮮味與在地飲食記憶完整呈現。<br/><br/>　　此外，本次特別邀請知名設計師顏伯駿操刀設計專屬提袋，以臺灣溫泉文化與鐵道旅行為靈感，融合特色視覺美學與可回收、重複使用的設計理念，讓提袋在享用便當後仍能延續日常使用，實踐永續旅行精神。<br/><br/>　　「台灣好湯・溫泉尋味便當」將於115年12月4日至17日限時販售，每組250元，於臺鐵臺北、板橋、七堵便當門市，以及臺北、松山、南港夢工場販售。邀請民眾搭乘鐵道、品味美食，展開一場結合溫泉、鐵道、美食與設計的暖心旅程。<br/><br/>「台灣好湯・溫泉尋味便當」販售資訊<br/><br/>臺北餐旅分處(七堵)<br/>販售日期：115年12月4日至17日(共14天)<br/>販售地點：松山夢工場、南港夢工場、臺北夢工場，台鐵便當七堵店<br/>販售時間：午餐及晚餐時段，每日限量發售<br/>售    價：250元/組<br/>洽詢電話：02-24553561<br/><br/>臺北餐旅分處(臺北)<br/>販售日期：115年12月4日至17日(共14天)<br/>販售地點：台鐵便當臺北1~4號店、板橋店<br/>販售時間：午餐及晚餐時段，每日限量發售<br/>售    價：250元/組<br/>洽詢電話：02-23619309</div>\n<div class=\"img-container\">\n<a href=\"/tra-tip-web/tip/file/e319e381-5d2b-42bb-8c1c-0ef75eac705d\" target=\"_blank\">\n<img alt=\"臉書圖卡.jpg\" src=\"https://tip-tr4cdn.cdn.hinet.net/tra-tip-web/tip/img/e319e381-5d2b-42bb-8c1c-0ef75eac705d/360x270\" title=\"另開視窗下載-臉書圖卡.jpg\"/>\n</a>\n</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 臺鐵公司×觀光署 推出「台灣好湯‧溫泉尋味便當」 溫泉美食、設計款提袋一次收藏 臺鐵公司×觀光署 推出「台灣好湯‧溫泉尋味便當」 溫泉美食、設計款提袋一次收藏 發佈日期：2026/12/3 上午 10:00 臺鐵公司攜手交通部觀光署，推出期間限定「台灣好湯・溫泉尋味便當」，將臺灣溫泉文化與地方美食融入旅途餐桌，讓旅客不用遠行，也能透過味蕾感受泡湯後的暖心幸福感。 本次便當由臺鐵公司附業營運處臺北餐旅分處主廚精心設計，主食「紫米菇菇溫泉炊飯」以紫米、白米黃金比例混蒸，加入美白菇及香菇，口感溫潤滑順，呈現如同浸潤碳酸氫鈉美人湯後的舒適潤澤感；主菜「泡菜燒肉」嚴選國產臺灣豬，搭配酸香泡菜，營造暖呼呼的溫泉暖身意象。配菜則有金黃綿密的「金沙豆腐佐紅黃甜椒」、融合傳統與創新的北投溫泉酒家經典料理「魷魚螺肉蒜」，以及依季節隨機選用山蘇或過貓等食材的「溫泉野菜」，將山林鮮味與在地飲食記憶完整呈現。 此外，本次特別邀請知名設計師顏伯駿操刀設計專屬提袋，以臺灣溫泉文化與鐵道旅行為靈感，融合特色視覺美學與可回收、重複使用的設計理念，讓提袋在享用便當後仍能延續日常使用，實踐永續旅行精神。 「台灣好湯・溫泉尋味便當」將於115年12月4日至17日限時販售，每組250元，於臺鐵臺北、板橋、七堵便當門市，以及臺北、松山、南港夢工場販售。邀請民眾搭乘鐵道、品味美食，展開一場結合溫泉、鐵道、美食與設計的暖心旅程。 「台灣好湯・溫泉尋味便當」販售資訊 臺北餐旅分處(七堵) 販售日期：115年12月4日至17日(共14天) 販售地點：松山夢工場、南港夢工場、臺北夢工場，台鐵便當七堵店 販售時間：午餐及晚餐時段，每日限量發售 售    價：250元/組 洽詢電話：02-24553561 臺北餐旅分處(臺北) 販售日期：115年12月4日至17日(共14天) 販售地點：台鐵便當臺北1~4號店、板橋店 販售時間：午餐及晚餐時段，每日限量發售 售    價：250元/組 洽詢電話：02-23619309 返回最新消息",
+        "content_hash": "md5:bf800ea41f5a59c590f6c233462a4e85",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [
+            "松山",
+            "南港",
+            "板橋",
+            "七堵",
+            "臺北"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -29031,6 +29071,31 @@
             "新營",
             "永康",
             "嘉義",
+            "新市"
+          ],
+          "predicted_resumption_time": "2026-12-05T11:30:00+08:00",
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
+      },
+      {
+        "scraped_at": "2026-12-14T21:14:25.871846+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">今 (12/5)日上午新市=永康間東正線電車線脫落，造成雙線不通</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>今 (12/5)日上午新市=永康間東正線電車線脫落，造成雙線不通</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/5 上午 10:45</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">一. 發生時間：115年12月5日8時15分。<br/>二. 發生地點：新市=永康間。<br/>三. 受損狀況：新市站電車線脫落。<br/>四. 搶修情形：已動員本公司電力單位至現場搶修。<br/><br/>五. 應變措施：<br/>(一) 本公司於8時30分成立一級應變小組，南區成立應變分組。<br/>(二) 因目前善化=永康間雙線不通，對號列車暫中途折返如下：<br/>1. 下行列車：於嘉義、新營、善化等站折返。<br/>2. 上行列車：於臺南站折返。<br/>(三) 隆田=臺南、善化=臺南間改公路接駁<br/>(四) 預估11時30分西正線搶通，採單線雙向行車。<br/><br/>六. 退、換票及改乘相關訊息：<br/>(一) 旅客預定乘車班次因受電車線故障影響，致列車達晚點退費標準，得自乘車日起一年內，持車票至各車站售票窗口辦理退費，免收退票手續費。<br/>(二) 因受電車線故障影響而中止乘車之旅客，得憑票自發生日起一年內請求退還票價，並免收退票手續費。<br/>(三) 使用信用卡購票旅客，可於乘車日起一年內，持原信用卡及車票正本，至各車站辦理退費至信用卡帳戶。<br/><br/>七. 乘客出門前，詢問列車最新運行資訊請洽：<br/>(一) 臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip)<br/>(二) 臺鐵24小時旅客服務電話：(02)2191-0096、0800-765-888(免付費電話，行動電話無法撥打)。<br/>(三) 各就近車站(臺鐵官方網站有各車站聯絡資訊)。</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 今 (12/5)日上午新市=永康間東正線電車線脫落，造成雙線不通 今 (12/5)日上午新市=永康間東正線電車線脫落，造成雙線不通 發佈日期：2026/12/5 上午 10:45 一. 發生時間：115年12月5日8時15分。 二. 發生地點：新市=永康間。 三. 受損狀況：新市站電車線脫落。 四. 搶修情形：已動員本公司電力單位至現場搶修。 五. 應變措施： (一) 本公司於8時30分成立一級應變小組，南區成立應變分組。 (二) 因目前善化=永康間雙線不通，對號列車暫中途折返如下： 1. 下行列車：於嘉義、新營、善化等站折返。 2. 上行列車：於臺南站折返。 (三) 隆田=臺南、善化=臺南間改公路接駁 (四) 預估11時30分西正線搶通，採單線雙向行車。 六. 退、換票及改乘相關訊息： (一) 旅客預定乘車班次因受電車線故障影響，致列車達晚點退費標準，得自乘車日起一年內，持車票至各車站售票窗口辦理退費，免收退票手續費。 (二) 因受電車線故障影響而中止乘車之旅客，得憑票自發生日起一年內請求退還票價，並免收退票手續費。 (三) 使用信用卡購票旅客，可於乘車日起一年內，持原信用卡及車票正本，至各車站辦理退費至信用卡帳戶。 七. 乘客出門前，詢問列車最新運行資訊請洽： (一) 臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip) (二) 臺鐵24小時旅客服務電話：(02)2191-0096、0800-765-888(免付費電話，行動電話無法撥打)。 (三) 各就近車站(臺鐵官方網站有各車站聯絡資訊)。 返回最新消息",
+        "content_hash": "md5:e461aaf7d8c7634b3887ce1c89554862",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": "Equipment_Failure",
+          "status": "Resumed_Single_Track",
+          "affected_lines": [],
+          "affected_stations": [
+            "永康",
+            "善化",
+            "嘉義",
+            "隆田",
+            "臺南",
+            "新營",
             "新市"
           ],
           "predicted_resumption_time": "2026-12-05T11:30:00+08:00",
@@ -29142,6 +29207,28 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:14:23.763304+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">今(12/5)日上午新市=永康間東正線電車線脫落3處，經全力搶修，預估於明日04時30分搶通，恢復雙線行車</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>今(12/5)日上午新市=永康間東正線電車線脫落3處，經全力搶修，預估於明日04時30分搶通，恢復雙線行車</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/5 下午 11:56</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">一、發生時間：115年12月5日08時15分。<br/><br/>二、發生地點：新市=永康間。<br/><br/>三、最新搶修及運轉情形：<br/>(一) 經本公司電力單位動員全力搶修，新市=永康間西正線於11時30分搶通，即時起該區間恢復「單線雙向行車」，並透過列車運轉整理，減少延誤影響情形。<br/>(二) 西正線搶通後隨即進行東正線搶修作業，本公司持續增派動員3輛維修車及電力維修人員與廠商技術人員計30餘人進行搶修，已於18時30分完成電力桿三角架及懸臂組安裝。<br/>(三) 隨後再增派1輛維修車進行電車線及吊掛線安裝及調整，目前預估於明日(12/6)03時30分搶修完成，後續進行路線電車線調整及巡檢，預計於04時30分首班車前，恢復雙線通車運轉。<br/>(四) 明日(12/6)(3122)次區間車屏東站表定05時00分開車，因應列車編組及車輛調度運用，屏東=嘉義間停駛。<br/><br/>四、乘客出門前，詢問列車最新運行資訊請洽：<br/>(一) 臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip)<br/>(二) 臺鐵24小時旅客服務電話：(02)2191-0096、0800-765-888(免付費電話，行動電話無法撥打)。<br/>(三) 各就近車站(臺鐵官方網站有各車站聯絡資訊)。</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 今(12/5)日上午新市=永康間東正線電車線脫落3處，經全力搶修，預估於明日04時30分搶通，恢復雙線行車 今(12/5)日上午新市=永康間東正線電車線脫落3處，經全力搶修，預估於明日04時30分搶通，恢復雙線行車 發佈日期：2026/12/5 下午 11:56 一、發生時間：115年12月5日08時15分。 二、發生地點：新市=永康間。 三、最新搶修及運轉情形： (一) 經本公司電力單位動員全力搶修，新市=永康間西正線於11時30分搶通，即時起該區間恢復「單線雙向行車」，並透過列車運轉整理，減少延誤影響情形。 (二) 西正線搶通後隨即進行東正線搶修作業，本公司持續增派動員3輛維修車及電力維修人員與廠商技術人員計30餘人進行搶修，已於18時30分完成電力桿三角架及懸臂組安裝。 (三) 隨後再增派1輛維修車進行電車線及吊掛線安裝及調整，目前預估於明日(12/6)03時30分搶修完成，後續進行路線電車線調整及巡檢，預計於04時30分首班車前，恢復雙線通車運轉。 (四) 明日(12/6)(3122)次區間車屏東站表定05時00分開車，因應列車編組及車輛調度運用，屏東=嘉義間停駛。 四、乘客出門前，詢問列車最新運行資訊請洽： (一) 臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip) (二) 臺鐵24小時旅客服務電話：(02)2191-0096、0800-765-888(免付費電話，行動電話無法撥打)。 (三) 各就近車站(臺鐵官方網站有各車站聯絡資訊)。 返回最新消息",
+        "content_hash": "md5:2a3a9527e6282bec2abdd2855261e4be",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": "Equipment_Failure",
+          "status": "Suspended",
+          "affected_lines": [],
+          "affected_stations": [
+            "永康",
+            "屏東",
+            "嘉義",
+            "新市"
+          ],
+          "predicted_resumption_time": "2026-12-06T04:30:00+08:00",
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -29167,6 +29254,26 @@
         "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">昨(12/5)日上午新市=永康間東正線電車線脫落3處， 經全力搶修，於今日04時03分搶修完畢，恢復雙線行車</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>昨(12/5)日上午新市=永康間東正線電車線脫落3處， 經全力搶修，於今日04時03分搶修完畢，恢復雙線行車</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/6 上午 6:55</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">一、發生時間：115年12月5日08時15分。<br/><br/>二、發生地點：新市=永康間。<br/><br/>三、最新搶修及運轉情形：<br/>(一)\t經本公司電力單位動員全力搶修，新市=永康間西正線於昨日(12/5)11時30分搶通，即時起該區間恢復「單線雙向行車」，並透過列車運轉整理，減少延誤影響情形。<br/>(二)\t西正線搶通後，隨即進行東正線搶修作業，本公司持續增派動員3輛維修車及電力維修車人員與廠商技術人員計30餘人進行搶修，已於昨日(12/5)18時30分完成電力桿三角架及懸臂組安裝。<br/>(三)\t隨後再增派1輛維修車進行電車線及吊掛線安裝及調整，已於今日04時03分搶修完成，進行路線電車線調整及巡檢並辦理試運轉，恢復雙線通車運轉。<br/><br/>四、造成旅客不便，臺鐵公司深致歉忱。<br/><br/>五、乘客出門前，詢問列車最新運行資訊請洽：<br/>(一)\t臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip)<br/>(二)\t臺鐵24小時旅客服務電話：(02)2191-0096、0800-765-888(免付費電話，行動電話無法撥打)。<br/>(三)\t各就近車站(臺鐵官方網站有各車站聯絡資訊)。<br/></div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回上一頁\" type=\"button\">返回上一頁</a>\n</div>\n</div>",
         "content_text": "::: 首頁 最新消息 昨(12/5)日上午新市=永康間東正線電車線脫落3處， 經全力搶修，於今日04時03分搶修完畢，恢復雙線行車 昨(12/5)日上午新市=永康間東正線電車線脫落3處， 經全力搶修，於今日04時03分搶修完畢，恢復雙線行車 發佈日期：2026/12/6 上午 6:55 一、發生時間：115年12月5日08時15分。 二、發生地點：新市=永康間。 三、最新搶修及運轉情形： (一)\t經本公司電力單位動員全力搶修，新市=永康間西正線於昨日(12/5)11時30分搶通，即時起該區間恢復「單線雙向行車」，並透過列車運轉整理，減少延誤影響情形。 (二)\t西正線搶通後，隨即進行東正線搶修作業，本公司持續增派動員3輛維修車及電力維修車人員與廠商技術人員計30餘人進行搶修，已於昨日(12/5)18時30分完成電力桿三角架及懸臂組安裝。 (三)\t隨後再增派1輛維修車進行電車線及吊掛線安裝及調整，已於今日04時03分搶修完成，進行路線電車線調整及巡檢並辦理試運轉，恢復雙線通車運轉。 四、造成旅客不便，臺鐵公司深致歉忱。 五、乘客出門前，詢問列車最新運行資訊請洽： (一)\t臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip) (二)\t臺鐵24小時旅客服務電話：(02)2191-0096、0800-765-888(免付費電話，行動電話無法撥打)。 (三)\t各就近車站(臺鐵官方網站有各車站聯絡資訊)。 返回上一頁",
         "content_hash": "md5:17436a1235600a7a7dbee02a467cf843",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": "Equipment_Failure",
+          "status": "Resumed_Single_Track",
+          "affected_lines": [],
+          "affected_stations": [
+            "永康",
+            "新市"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": "2026-12-06T04:03:00+08:00",
+          "service_type": "partial_operation",
+          "service_details": "單線行車"
+        }
+      },
+      {
+        "scraped_at": "2026-12-14T21:14:22.821742+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">昨(12/5)日上午新市=永康間東正線電車線脫落3處， 經全力搶修，於今日04時03分搶修完畢，恢復雙線行車</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>昨(12/5)日上午新市=永康間東正線電車線脫落3處， 經全力搶修，於今日04時03分搶修完畢，恢復雙線行車</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/6 上午 6:55</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">一、發生時間：115年12月5日08時15分。<br/><br/>二、發生地點：新市=永康間。<br/><br/>三、最新搶修及運轉情形：<br/>(一)\t經本公司電力單位動員全力搶修，新市=永康間西正線於昨日(12/5)11時30分搶通，即時起該區間恢復「單線雙向行車」，並透過列車運轉整理，減少延誤影響情形。<br/>(二)\t西正線搶通後，隨即進行東正線搶修作業，本公司持續增派動員3輛維修車及電力維修車人員與廠商技術人員計30餘人進行搶修，已於昨日(12/5)18時30分完成電力桿三角架及懸臂組安裝。<br/>(三)\t隨後再增派1輛維修車進行電車線及吊掛線安裝及調整，已於今日04時03分搶修完成，進行路線電車線調整及巡檢並辦理試運轉，恢復雙線通車運轉。<br/><br/>四、造成旅客不便，臺鐵公司深致歉忱。<br/><br/>五、乘客出門前，詢問列車最新運行資訊請洽：<br/>(一)\t臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip)<br/>(二)\t臺鐵24小時旅客服務電話：(02)2191-0096、0800-765-888(免付費電話，行動電話無法撥打)。<br/>(三)\t各就近車站(臺鐵官方網站有各車站聯絡資訊)。<br/></div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 昨(12/5)日上午新市=永康間東正線電車線脫落3處， 經全力搶修，於今日04時03分搶修完畢，恢復雙線行車 昨(12/5)日上午新市=永康間東正線電車線脫落3處， 經全力搶修，於今日04時03分搶修完畢，恢復雙線行車 發佈日期：2026/12/6 上午 6:55 一、發生時間：115年12月5日08時15分。 二、發生地點：新市=永康間。 三、最新搶修及運轉情形： (一)\t經本公司電力單位動員全力搶修，新市=永康間西正線於昨日(12/5)11時30分搶通，即時起該區間恢復「單線雙向行車」，並透過列車運轉整理，減少延誤影響情形。 (二)\t西正線搶通後，隨即進行東正線搶修作業，本公司持續增派動員3輛維修車及電力維修車人員與廠商技術人員計30餘人進行搶修，已於昨日(12/5)18時30分完成電力桿三角架及懸臂組安裝。 (三)\t隨後再增派1輛維修車進行電車線及吊掛線安裝及調整，已於今日04時03分搶修完成，進行路線電車線調整及巡檢並辦理試運轉，恢復雙線通車運轉。 四、造成旅客不便，臺鐵公司深致歉忱。 五、乘客出門前，詢問列車最新運行資訊請洽： (一)\t臺鐵官方網站，網址(http://www.railway.gov.tw/tra-tip-web/tip) (二)\t臺鐵24小時旅客服務電話：(02)2191-0096、0800-765-888(免付費電話，行動電話無法撥打)。 (三)\t各就近車站(臺鐵官方網站有各車站聯絡資訊)。 返回最新消息",
+        "content_hash": "md5:abb0ea30fdd28b2742e8dfa55fee48ab",
         "extracted_data": {
           "report_version": null,
           "event_type": "Equipment_Failure",
@@ -29318,6 +29425,26 @@
           "service_type": null,
           "service_details": null
         }
+      },
+      {
+        "scraped_at": "2026-12-14T21:14:19.198766+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">蘇花公路新澳隧道交管至12月11日　歡迎搭乘臺鐵往返宜蘭、花蓮地區</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>蘇花公路新澳隧道交管至12月11日　歡迎搭乘臺鐵往返宜蘭、花蓮地區</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/8 下午 1:40</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　依交通部公路局東區養護工程分局公告，新澳隧道南下線自115年11月30日至12月11日進行機電設備工程，每日8時至18時封閉南下線，由北上線供雙向車輛輪流放行。管制期間，南、北雙向車輛均須配合現場指揮通行，行車時間可能因等候放行而延長。<br/><br/>　　因應蘇花公路台9線新澳隧道施工期間實施交通管制。目前臺鐵公司相關路線運能尚有餘裕，歡迎近期往返宜蘭、花蓮或由北部前往花東地區的民眾多搭乘臺鐵，避開施工路段，減少等候通行時間。<br/><br/>　　旅客可於出發前透過臺鐵公司官網或「台鐵e訂通」App查詢列車時刻，依行程選擇並預訂合適班次，以利安排行程。</div>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=1\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 蘇花公路新澳隧道交管至12月11日　歡迎搭乘臺鐵往返宜蘭、花蓮地區 蘇花公路新澳隧道交管至12月11日　歡迎搭乘臺鐵往返宜蘭、花蓮地區 發佈日期：2026/12/8 下午 1:40 依交通部公路局東區養護工程分局公告，新澳隧道南下線自115年11月30日至12月11日進行機電設備工程，每日8時至18時封閉南下線，由北上線供雙向車輛輪流放行。管制期間，南、北雙向車輛均須配合現場指揮通行，行車時間可能因等候放行而延長。 因應蘇花公路台9線新澳隧道施工期間實施交通管制。目前臺鐵公司相關路線運能尚有餘裕，歡迎近期往返宜蘭、花蓮或由北部前往花東地區的民眾多搭乘臺鐵，避開施工路段，減少等候通行時間。 旅客可於出發前透過臺鐵公司官網或「台鐵e訂通」App查詢列車時刻，依行程選擇並預訂合適班次，以利安排行程。 返回最新消息",
+        "content_hash": "md5:cd3f958e6d27ae159368fb7a3b05885d",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [
+            "花蓮",
+            "宜蘭"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
       }
     ],
     "predicted_resumption_time": null,
@@ -29339,6 +29466,25 @@
         "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵公司「高雄市高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵公司「高雄市高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/9 下午 4:49</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　臺鐵公司辦理「高雄市高雄車站旅館大樓增、改、修建營運移轉案」自115年12月4日(五)起公告招商，於116年2月1日(一)下午5時截止收件，歡迎各界踴躍參與投資。<br/><br/>　　高雄車站旅館大樓由交通部鐵道局興建，位於高雄車站與高雄捷運共站的車站專用區，為地上11層之建築物，總樓地板面積約為2萬2,958.13平方公尺。旅館大樓與地上10層之商業大樓透過天棚相連，旅客可自單車步道或車站上到天棚，俯瞰逾80年歷史的舊高雄車站。<br/><br/>　　高雄車站站區串聯臺鐵、高雄捷運、國道客運及市區公車，為旅客往返高雄市區及外縣市的重要交通轉乘樞紐。旅館大樓鄰近各運具轉乘節點，旅客抵站後可就近住宿、用餐，並搭乘大眾運輸前往市區各地，滿足商務、觀光及轉乘旅客的不同需求。<br/><br/>　　臺鐵公司期盼透過本案引進多元住宿及餐飲服務，結合綠意盎然的天棚，及休憩空間、商業大樓與車站周邊商業機能，讓旅客在候車、轉乘之餘，也能於站區停留、休憩及消費。藉由旅館大樓活化營運，完善車站從抵達、轉乘到住宿之一站式旅運服務，並將站區人流延伸至周邊商圈，帶動高雄車站站區更新與發展，進一步形塑兼具交通、觀光及商務功能的城市門戶。<br/><br/>　　如欲瞭解本案更多招商資訊，可至財政部促參司官網(https://ppp.mof.gov.tw/pmof/index) 免費下載本案招商文件。另為使潛在投資人更進一步瞭解本案，臺鐵公司預計於本(12)月下旬辦理招商說明會，詳情屆時將另行公告於臺鐵公司官網，敬邀各界踴躍參與投資。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/92512da7-d513-4771-b645-1f87760df0cd\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-臺鐵公司招商公告.pdf\" type=\"submit\">臺鐵公司招商公告.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回上一頁\" type=\"button\">返回上一頁</a>\n</div>\n</div>",
         "content_text": "::: 首頁 最新消息 臺鐵公司「高雄市高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請 臺鐵公司「高雄市高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請 發佈日期：2026/12/9 下午 4:49 臺鐵公司辦理「高雄市高雄車站旅館大樓增、改、修建營運移轉案」自115年12月4日(五)起公告招商，於116年2月1日(一)下午5時截止收件，歡迎各界踴躍參與投資。 高雄車站旅館大樓由交通部鐵道局興建，位於高雄車站與高雄捷運共站的車站專用區，為地上11層之建築物，總樓地板面積約為2萬2,958.13平方公尺。旅館大樓與地上10層之商業大樓透過天棚相連，旅客可自單車步道或車站上到天棚，俯瞰逾80年歷史的舊高雄車站。 高雄車站站區串聯臺鐵、高雄捷運、國道客運及市區公車，為旅客往返高雄市區及外縣市的重要交通轉乘樞紐。旅館大樓鄰近各運具轉乘節點，旅客抵站後可就近住宿、用餐，並搭乘大眾運輸前往市區各地，滿足商務、觀光及轉乘旅客的不同需求。 臺鐵公司期盼透過本案引進多元住宿及餐飲服務，結合綠意盎然的天棚，及休憩空間、商業大樓與車站周邊商業機能，讓旅客在候車、轉乘之餘，也能於站區停留、休憩及消費。藉由旅館大樓活化營運，完善車站從抵達、轉乘到住宿之一站式旅運服務，並將站區人流延伸至周邊商圈，帶動高雄車站站區更新與發展，進一步形塑兼具交通、觀光及商務功能的城市門戶。 如欲瞭解本案更多招商資訊，可至財政部促參司官網(https://ppp.mof.gov.tw/pmof/index) 免費下載本案招商文件。另為使潛在投資人更進一步瞭解本案，臺鐵公司預計於本(12)月下旬辦理招商說明會，詳情屆時將另行公告於臺鐵公司官網，敬邀各界踴躍參與投資。 附件下載： 臺鐵公司招商公告.pdf 返回上一頁",
         "content_hash": "md5:11538e3d9dd9300ddfe7ba374e25cce4",
+        "extracted_data": {
+          "report_version": null,
+          "event_type": null,
+          "status": null,
+          "affected_lines": [],
+          "affected_stations": [
+            "高雄"
+          ],
+          "predicted_resumption_time": null,
+          "actual_resumption_time": null,
+          "service_type": null,
+          "service_details": null
+        }
+      },
+      {
+        "scraped_at": "2026-12-14T21:14:18.250634+08:00",
+        "content_html": "<div class=\"container main-wrap\" id=\"content\">\n<!-- 中間內容導盲磚 -->\n<a accesskey=\"C\" href=\"#C\" id=\"AC\" name=\"C\" title=\"中間主要內容區，此區塊呈現網頁的網頁內容\">:::</a>\n<!--麵包屑-->\n<ol class=\"breadcrumb\">\n<li>\n<a href=\"/tra-tip-web/tip\" title=\"首頁\">首頁</a>\n</li>\n<li title=\"最新消息\">最新消息</li>\n<li><span aria-current=\"page\">臺鐵公司「高雄市高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請</span></li>\n</ol>\n<!--麵包屑 end-->\n<!--標題-->\n<div class=\"title-liner newshead\">\n<h2 class=\"headright\">\n<strong>臺鐵公司「高雄市高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請</strong>\n</h2>\n<br/>\n<ul class=\"title-info\">\n<li>發佈日期：2026/12/9 下午 4:49</li>\n</ul>\n</div>\n<div class=\"article\">\n<div class=\"indent\">　　臺鐵公司辦理「高雄市高雄車站旅館大樓增、改、修建營運移轉案」自115年12月4日(五)起公告招商，於116年2月1日(一)下午5時截止收件，歡迎各界踴躍參與投資。<br/><br/>　　高雄車站旅館大樓由交通部鐵道局興建，位於高雄車站與高雄捷運共站的車站專用區，為地上11層之建築物，總樓地板面積約為2萬2,958.13平方公尺。旅館大樓與地上10層之商業大樓透過天棚相連，旅客可自單車步道或車站上到天棚，俯瞰逾80年歷史的舊高雄車站。<br/><br/>　　高雄車站站區串聯臺鐵、高雄捷運、國道客運及市區公車，為旅客往返高雄市區及外縣市的重要交通轉乘樞紐。旅館大樓鄰近各運具轉乘節點，旅客抵站後可就近住宿、用餐，並搭乘大眾運輸前往市區各地，滿足商務、觀光及轉乘旅客的不同需求。<br/><br/>　　臺鐵公司期盼透過本案引進多元住宿及餐飲服務，結合綠意盎然的天棚，及休憩空間、商業大樓與車站周邊商業機能，讓旅客在候車、轉乘之餘，也能於站區停留、休憩及消費。藉由旅館大樓活化營運，完善車站從抵達、轉乘到住宿之一站式旅運服務，並將站區人流延伸至周邊商圈，帶動高雄車站站區更新與發展，進一步形塑兼具交通、觀光及商務功能的城市門戶。<br/><br/>　　如欲瞭解本案更多招商資訊，可至財政部促參司官網(https://ppp.mof.gov.tw/pmof/index) 免費下載本案招商文件。另為使潛在投資人更進一步瞭解本案，臺鐵公司預計於本(12)月下旬辦理招商說明會，詳情屆時將另行公告於臺鐵公司官網，敬邀各界踴躍參與投資。</div>\n<div class=\"img-container\">\n</div>\n<dl class=\"dl-explain\">\n<dt>附件下載：</dt>\n<dd>\n<div>\n<a href=\"/tra-tip-web/tip/file/92512da7-d513-4771-b645-1f87760df0cd\" target=\"_blank\">\n<button class=\"btn btn-linear\" title=\"另開視窗下載-臺鐵公司招商公告.pdf\" type=\"submit\">臺鐵公司招商公告.pdf</button>\n</a>\n</div>\n</dd>\n</dl>\n</div>\n<!--緊急消息內容-->\n<!--緊急消息內容 end -->\n<hr/>\n<div class=\"btn-gogroup\">\n<a class=\"btn btn-line btn-lg\" href=\"/tra-tip-web/tip/tip009/tip911/newsList?page=0\" title=\"返回最新消息\" type=\"button\">返回最新消息</a>\n</div>\n</div>",
+        "content_text": "::: 首頁 最新消息 臺鐵公司「高雄市高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請 臺鐵公司「高雄市高雄車站旅館大樓增、改、修建營運移轉案」公告招商 敬邀各界投資人踴躍提出申請 發佈日期：2026/12/9 下午 4:49 臺鐵公司辦理「高雄市高雄車站旅館大樓增、改、修建營運移轉案」自115年12月4日(五)起公告招商，於116年2月1日(一)下午5時截止收件，歡迎各界踴躍參與投資。 高雄車站旅館大樓由交通部鐵道局興建，位於高雄車站與高雄捷運共站的車站專用區，為地上11層之建築物，總樓地板面積約為2萬2,958.13平方公尺。旅館大樓與地上10層之商業大樓透過天棚相連，旅客可自單車步道或車站上到天棚，俯瞰逾80年歷史的舊高雄車站。 高雄車站站區串聯臺鐵、高雄捷運、國道客運及市區公車，為旅客往返高雄市區及外縣市的重要交通轉乘樞紐。旅館大樓鄰近各運具轉乘節點，旅客抵站後可就近住宿、用餐，並搭乘大眾運輸前往市區各地，滿足商務、觀光及轉乘旅客的不同需求。 臺鐵公司期盼透過本案引進多元住宿及餐飲服務，結合綠意盎然的天棚，及休憩空間、商業大樓與車站周邊商業機能，讓旅客在候車、轉乘之餘，也能於站區停留、休憩及消費。藉由旅館大樓活化營運，完善車站從抵達、轉乘到住宿之一站式旅運服務，並將站區人流延伸至周邊商圈，帶動高雄車站站區更新與發展，進一步形塑兼具交通、觀光及商務功能的城市門戶。 如欲瞭解本案更多招商資訊，可至財政部促參司官網(https://ppp.mof.gov.tw/pmof/index) 免費下載本案招商文件。另為使潛在投資人更進一步瞭解本案，臺鐵公司預計於本(12)月下旬辦理招商說明會，詳情屆時將另行公告於臺鐵公司官網，敬邀各界踴躍參與投資。 附件下載： 臺鐵公司招商公告.pdf 返回最新消息",
+        "content_hash": "md5:6b3d47a1cbf337c7e8b7ec0b76c9b292",
         "extracted_data": {
           "report_version": null,
           "event_type": null,
